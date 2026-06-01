@@ -1,4 +1,4 @@
-# Append-Only Event Store
+# Eventrail
 
 A small NestJS HTTP service that stores JSON events in an append-only log file and rebuilds its in-memory index after restart.
 

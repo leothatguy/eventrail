@@ -1,8 +1,8 @@
 {
-  "name": "append-only-event-store",
+  "name": "eventrail",
   "version": "1.0.0",
   "private": true,
-  "description": "NestJS append-only event store for HNG infrastructure resilience task",
+  "description": "NestJS append-only event store prototype for HNG infrastructure resilience task",
   "scripts": {
     "build": "nest build",
     "start": "nest start",
